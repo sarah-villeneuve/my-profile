@@ -1,0 +1,99 @@
+body {
+	background-color: white;
+	color: lightpink;
+	font-family: "Instrument Serif", serif;
+  	font-weight: 400;
+  	font-style: normal;	
+}
+
+h1, h2 {
+  	font-family: "Oswald", sans-serif;
+  	font-optical-sizing: auto;
+  	font-weight: 400;
+  	font-style: normal;
+	color: lightcoral;
+}
+
+h1 {
+	font-size: 31px;
+}
+
+h2 {
+	font-size: 24px;
+	text-decoration: underline;
+}
+
+a {
+	font-family: "Oswald", sans-serif;
+  	font-size: 14px;
+  	font-weight: 400;
+  	font-style: normal;
+	text-decoration: none;
+	color: royalblue;
+}
+
+a:hover {
+	font-family: "Oswald", sans-serif;
+  	font-size: 14px;
+  	font-weight: 400;
+  	font-style: normal;
+	color: cyan;
+}
+
+/* Custom design with class */
+
+.container{
+	width: 700px;
+	margin: 40px auto;
+}
+
+@media (max-width: 760px) {
+	.container {
+		width:600px ;
+	}
+}
+
+@media (max-width: 500px) {
+	.container {
+		width: 400px ;
+	}
+}
+
+.card{
+	background-color: white;
+    padding: 40px;
+    margin: 50px;
+    box-shadow: 0px 10px 30px;
+    border-radius: 4px;
+    text-align: center;
+}
+
+.img-circle {
+	border-radius: 50%;
+	width: 150px;
+}
+
+.btn-blue {
+	background-color: royalblue;
+	color: white;
+	padding: 10px 20px;
+	border-radius: 4px;
+}
+
+.list-horizontal {
+	list-style: none;
+	padding-left: 0px;
+}
+
+.list-horizontal li {
+	display: inline;
+	padding: 10px;
+}
+
+.list-horizontal i {
+	font-size:20px;
+}
+
+#introduction p {
+	margin-bottom: 40px;
+}
